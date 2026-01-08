@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  font-family: "Rubik", sans-serif;
+  margin: 0px;
+  padding: 0px;
+}
+
+.products,
+.rossa {
+  font-family: "Lora", serif;
+}
+
+.name {
+  font-family: "Lora", serif;
+}
+
+.abc {
+  font-size: 0.9rem;
+}

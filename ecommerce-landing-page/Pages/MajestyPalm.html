@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Rossa</title>
+  </head>
+  <body class="font-['Rubik']">
+    <nav class="flex items-center justify-between px-6 py-4 mx-auto max-w-7xl">
+      <img src="/logo.png" alt="logo" class="w-[100px] md:w-[150px]" />
+
+      <ul class="items-center hidden gap-8 lg:flex">
+        <li class="hover:text-[#f34f3f]"><a href="/index.html">HOME</a></li>
+        <li class="hover:text-[#f34f3f]"><a href="/shop.html">SHOP</a></li>
+        <li class="hover:text-[#f34f3f]"><a href="/blog.html">BLOG</a></li>
+        <li class="hover:text-[#f34f3f]"><a href="/about.html">ABOUT</a></li>
+        <li class="hover:text-[#f34f3f]">
+          <a href="/contact.html">CONTACT</a>
+        </li>
+      </ul>
+
+      <div class="items-center hidden gap-6 md:flex">
+        <div class="relative">
+          <input
+            type="text"
+            placeholder="Search"
+            class="border-b border-gray-300 px-2 py-1 text-sm outline-none focus:border-[#f34f3f] transition-colors"
+          />
+          <i
+            class="absolute text-gray-400 -translate-y-1/2 fas fa-search right-2 top-1/2"
+          ></i>
+        </div>
+        <i
+          class="fas fa-user-circle text-xl cursor-pointer hover:text-[#f34f3f]"
+        ></i>
+        <i
+          class="fas fa-shopping-cart text-xl cursor-pointer hover:text-[#f34f3f]"
+        ></i>
+      </div>
+
+      <button class="text-2xl lg:hidden">
+        <i class="fas fa-bars"></i>
+      </button>
+    </nav>
+
+    <section>
+      <div class="relative w-full h-[200px] md:h-[400px]">
+        <img
+          src="https://eme-4.myshopify.com/cdn/shop/files/testmonal-bg_7d1bccdc-aeeb-4d9d-ae18-35fe0dc21a29.jpg?v=1663067078"
+          alt=""
+          class="object-cover w-full h-full"
+        />
+        <h1
+          class="absolute inset-0 z-10 flex items-center justify-center text-3xl font-semibold text-[#323232] md:text-5xl"
+        >
+          Majesty Palm
+        </h1>
+      </div>
+    </section>
+
+    <section class="px-6 py-12 mx-auto max-w-7xl lg:py-24">
+      <div class="grid items-start grid-cols-1 gap-12 lg:grid-cols-2">
+        <div class="w-full">
+          <img
+            src="https://eme-4.myshopify.com/cdn/shop/products/p1_large.jpg?v=1663130340"
+            alt="Majesty Palm"
+            class="w-full h-auto rounded-lg shadow-sm"
+          />
+        </div>
+
+        <div class="flex flex-col">
+          <h1 class="text-3xl font-medium text-[#323232]">Majesty Palm</h1>
+          <p class="mt-2 text-gray-500">SKU: 1411</p>
+          <p class="text-2xl font-semibold text-[#f34f3f] mt-2">$20.00</p>
+
+          <p class="mt-6 leading-relaxed text-gray-600">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsa, sint
+            ipsum? Facilis unde enim rerum id, nisi dolorum nam aliquid eveniet
+            labore maiores?
+          </p>
+
+          <div class="mt-8 space-y-6">
+            <div class="flex items-center gap-4">
+              <button
+                class="flex-grow md:flex-none md:w-[250px] text-lg font-medium rounded p-4 bg-[#f34f3f] text-white hover:bg-gray-900 transition-colors"
+              >
+                Add To Cart
+              </button>
+              <i
+                class="text-4xl fa-solid fa-heart text-[#f34f3f] hover:text-gray-900 cursor-pointer"
+              ></i>
+            </div>
+
+            <div class="flex items-center gap-2">
+              <input type="checkbox" id="term" class="accent-[#f34f3f]" />
+              <label for="term" class="text-sm text-gray-600"
+                >I agree with the terms and conditions</label
+              >
+            </div>
+
+            <button
+              class="w-full lg:max-w-[500px] text-lg font-medium p-4 bg-[#f34f3f] text-white rounded hover:bg-gray-900 transition-colors"
+            >
+              BUY IT NOW
+            </button>
+          </div>
+
+          <div class="pt-8 mt-10 border-t">
+            <p
+              class="text-sm font-medium mb-4 text-[#323232] text-center lg:text-left"
+            >
+              GUARANTEED SAFE CHECKOUT
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 lg:justify-start">
+              <img
+                src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/paypal-a7c68b85.svg"
+                height="25"
+                alt="paypal"
+              />
+              <img
+                src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/american_express-1efdc6a3.svg"
+                height="25"
+                alt="amex"
+              />
+              <img
+                src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/apple_pay-1721ebad.svg"
+                height="25"
+                alt="apple pay"
+              />
+              <img
+                src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/visa-65d650f7.svg"
+                height="25"
+                alt="visa"
+              />
+              <img
+                src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/master-54b5a7ce.svg"
+                height="25"
+                alt="master"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

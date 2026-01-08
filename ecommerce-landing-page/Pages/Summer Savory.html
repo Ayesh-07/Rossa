@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Rossa - Summer Savory</title>
+  </head>
+  <body class="font-['Rubik'] overflow-x-hidden">
+    <nav
+      class="relative flex items-center justify-between px-6 py-4 mx-auto max-w-7xl"
+    >
+      <img src="/logo.png" alt="logo" class="w-[120px] md:w-[150px]" />
+
+      <div class="hidden gap-8 text-sm font-medium lg:flex">
+        <a href="/index.html" class="hover:text-[#f34f3f]">HOME</a>
+        <a href="/shop.html" class="hover:text-[#f34f3f]">SHOP</a>
+        <a href="/blog.html" class="hover:text-[#f34f3f]">BLOG</a>
+        <a href="/about.html" class="hover:text-[#f34f3f]">ABOUT</a>
+        <a href="/contact.html" class="hover:text-[#f34f3f]">CONTACT</a>
+      </div>
+
+      <div class="flex items-center gap-4 md:gap-6">
+        <div class="items-center hidden py-1 border-b border-gray-300 md:flex">
+          <input
+            type="text"
+            placeholder="Search"
+            class="px-2 text-sm outline-none"
+          />
+          <i
+            class="fas fa-search text-gray-500 cursor-pointer hover:text-[#f34f3f]"
+          ></i>
+        </div>
+        <i
+          class="fas fa-user-circle text-xl cursor-pointer hover:text-[#f34f3f]"
+        ></i>
+        <i
+          class="fas fa-shopping-cart text-xl cursor-pointer hover:text-[#f34f3f]"
+        ></i>
+        <button id="menu-btn" class="text-2xl lg:hidden focus:outline-none">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+
+      <div
+        id="mobile-menu"
+        class="absolute left-0 z-50 flex-col hidden w-full p-6 bg-white border-t shadow-xl top-full lg:hidden"
+      >
+        <a href="/index.html" class="py-2 border-b">HOME</a>
+        <a href="/shop.html" class="py-2 border-b">SHOP</a>
+        <a href="/blog.html" class="py-2 border-b">BLOG</a>
+        <a href="/about.html" class="py-2 border-b">ABOUT</a>
+        <a href="/contact.html" class="py-2">CONTACT</a>
+      </div>
+    </nav>
+
+    <section>
+      <div class="relative w-full h-[250px] md:h-[400px]">
+        <img
+          src="https://eme-4.myshopify.com/cdn/shop/files/testmonal-bg_7d1bccdc-aeeb-4d9d-ae18-35fe0dc21a29.jpg?v=1663067078"
+          class="object-cover w-full h-full"
+          alt="banner"
+        />
+        <div class="absolute inset-0 flex items-center justify-center">
+          <h1 class="text-3xl md:text-5xl font-semibold text-[#323232]">
+            Summer Savory
+          </h1>
+        </div>
+      </div>
+    </section>
+
+    <main class="px-6 py-10 mx-auto max-w-7xl lg:py-20">
+      <div class="grid grid-cols-1 gap-10 lg:grid-cols-2">
+        <div class="w-full">
+          <img
+            src="//eme-4.myshopify.com/cdn/shop/products/8_46476e7d-fd9d-45aa-a2ae-14a0dd33555a_1024x1024_crop_center.jpg?v=1663130305"
+            class="w-full h-auto rounded-lg"
+            alt="Summer Savory"
+          />
+        </div>
+
+        <div class="flex flex-col">
+          <h2 class="text-3xl font-medium">Summer Savory</h2>
+          <p class="mt-2 text-gray-500">SKU: 1411</p>
+          <p class="text-2xl font-semibold text-[#f34f3f] mt-2">$90.00</p>
+          <p class="text-[#323232] mt-5 leading-relaxed">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa, sint
+            ipsum? Facilis unde enim rerum id.
+          </p>
+
+          <div class="mt-8">
+            <div class="flex flex-wrap items-center gap-4 mb-6">
+              <button
+                class="flex-1 min-w-[200px] md:max-w-[250px] text-lg font-medium rounded p-3 bg-[#f34f3f] text-white hover:bg-gray-900 transition"
+              >
+                Add To Cart
+              </button>
+              <i
+                class="text-4xl fa-solid fa-heart text-[#f34f3f] hover:text-gray-900 cursor-pointer"
+              ></i>
+            </div>
+
+            <div class="flex items-center gap-2 mb-6">
+              <input type="checkbox" id="term" class="accent-[#f34f3f]" />
+              <label for="term" class="text-sm"
+                >I agree with the terms and conditions</label
+              >
+            </div>
+
+            <button
+              class="w-full lg:max-w-[500px] text-lg font-medium p-3 bg-[#f34f3f] text-white rounded hover:bg-gray-900 transition"
+            >
+              BUY IT NOW
+            </button>
+          </div>
+
+          <div class="pt-6 mt-10 border-t">
+            <p
+              class="mb-4 text-sm font-medium tracking-wider text-center text-gray-400 uppercase lg:text-left"
+            >
+              Guaranteed safe checkout
+            </p>
+            <div class="flex flex-wrap justify-center gap-4 lg:justify-start">
+              <img
+                src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/paypal-a7c68b85.svg"
+                class="h-8"
+                alt="paypal"
+              />
+              <img
+                src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/visa-65d650f7.svg"
+                class="h-8"
+                alt="visa"
+              />
+              <img
+                src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/master-54b5a7ce.svg"
+                class="h-8"
+                alt="master"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script>
+      const btn = document.getElementById("menu-btn");
+      const menu = document.getElementById("mobile-menu");
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+        menu.classList.toggle("flex");
+      });
+    </script>
+  </body>
+</html>

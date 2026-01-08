@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora&family=Rubik&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <title>Wild Roses</title>
+  </head>
+  <body>
+    <!-- ================= NAVBAR ================= -->
+    <nav class="flex items-center justify-between px-6 py-4 border-b">
+      <!-- Logo -->
+      <img src="/logo.png" alt="logo" class="w-[120px] md:w-[150px]" />
+
+      <!-- Desktop Menu -->
+      <ul class="hidden gap-8 font-medium md:flex">
+        <li class="hover:text-[#f34f3f]"><a href="/index.html">HOME</a></li>
+        <li class="hover:text-[#f34f3f]"><a href="/shop.html">SHOP</a></li>
+        <li class="hover:text-[#f34f3f]"><a href="/blog.html">BLOG</a></li>
+        <li class="hover:text-[#f34f3f]"><a href="/about.html">ABOUT</a></li>
+        <li class="hover:text-[#f34f3f]">
+          <a href="/contact.html">CONTACT</a>
+        </li>
+      </ul>
+
+      <!-- Desktop Icons -->
+      <div class="items-center hidden gap-6 md:flex">
+        <input
+          type="text"
+          placeholder="Search our store"
+          class="px-2 py-1 text-sm border outline-none"
+        />
+        <i
+          class="fas fa-search text-xl hover:text-[#f34f3f] cursor-pointer"
+        ></i>
+        <i
+          class="fas fa-user-circle text-xl hover:text-[#f34f3f] cursor-pointer"
+        ></i>
+        <i
+          class="relative cursor-pointer fas fa-shopping-cart hover:text-[#f34f3f]"
+        >
+          <span
+            class="absolute -top-2 -right-2 bg-[#f34f3f] text-white text-[10px] rounded-full h-4 w-4 flex items-center justify-center"
+            >0</span
+          >
+        </i>
+      </div>
+
+      <button id="menuBtn" class="text-2xl md:hidden">
+        <i class="fas fa-bars"></i>
+      </button>
+    </nav>
+
+    <div
+      id="mobileMenu"
+      class="flex-col hidden gap-4 px-6 py-6 border-b md:hidden"
+    >
+      <a href="/index.html" class="hover:text-[#f34f3f]">HOME</a>
+      <a href="/shop.html" class="hover:text-[#f34f3f]">SHOP</a>
+      <a href="/blog.html" class="hover:text-[#f34f3f]">BLOG</a>
+      <a href="/about.html" class="hover:text-[#f34f3f]">ABOUT</a>
+      <a href="/contact.html" class="hover:text-[#f34f3f]">CONTACT</a>
+    </div>
+
+    <section class="mt-6">
+      <div class="relative w-full h-[250px] md:h-[400px]">
+        <img
+          src="https://eme-4.myshopify.com/cdn/shop/files/testmonal-bg_7d1bccdc-aeeb-4d9d-ae18-35fe0dc21a29.jpg?v=1663067078"
+          class="object-cover w-full h-full"
+        />
+        <h1
+          class="absolute inset-0 flex items-center justify-center text-3xl md:text-5xl font-semibold text-[#323232]"
+        >
+          Wild Roses
+        </h1>
+      </div>
+    </section>
+
+    <section class="grid grid-cols-1 gap-10 px-6 my-20 md:grid-cols-2 md:px-20">
+      <div class="flex justify-center">
+        <img
+          src="//eme-4.myshopify.com/cdn/shop/products/10_1024x1024_crop_center.jpg?v=1663130300"
+          class="max-w-full"
+        />
+      </div>
+
+      <div>
+        <h1 class="text-2xl font-medium">Wild Roses</h1>
+        <p class="mt-2 text-gray-500">SKU: 1411</p>
+        <p class="text-xl font-semibold text-[#f34f3f]">$10.00</p>
+
+        <p class="mt-4 text-sm text-[#323232] leading-6">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis unde
+          enim rerum id nisi dolorum nam aliquid eveniet labore maiores.
+        </p>
+
+        <div class="flex items-center gap-6 mt-6">
+          <button
+            class="w-full md:w-auto px-10 py-3 text-white bg-[#f34f3f] rounded hover:bg-gray-900"
+          >
+            Add To Cart
+          </button>
+
+          <i
+            class="fa-solid fa-heart text-4xl text-[#f34f3f] hover:text-gray-900 cursor-pointer"
+          ></i>
+        </div>
+
+        <label class="block mt-4 text-sm">
+          <input type="checkbox" class="mr-2" />
+          I agree with the terms and conditions
+        </label>
+
+        <button
+          class="w-full mt-5 py-3 text-white bg-[#f34f3f] rounded hover:bg-gray-900"
+        >
+          BUY IT NOW
+        </button>
+
+        <p class="mt-5 text-sm font-medium">Guaranteed safe checkout</p>
+
+        <!-- Payments -->
+        <div class="flex flex-wrap gap-4 mt-4">
+          <img
+            src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/paypal-a7c68b85.svg"
+            height="35"
+          />
+          <img
+            src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/visa-65d650f7.svg"
+            height="35"
+          />
+          <img
+            src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/master-54b5a7ce.svg"
+            height="35"
+          />
+          <img
+            src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/apple_pay-1721ebad.svg"
+            height="35"
+          />
+          <img
+            src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/google_pay-34c30515.svg"
+            height="35"
+          />
+        </div>
+      </div>
+    </section>
+
+    <script>
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+    </script>
+  </body>
+</html>

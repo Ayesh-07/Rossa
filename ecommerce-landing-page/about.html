@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="index.css" />
+    <title>Rossa</title>
+  </head>
+  <body>
+    <!-- navbar -->
+
+    <nav class="flex flex-row justify-between m-6">
+      <!-- logo -->
+      <img
+        class="m-2"
+        src="/logo.png"
+        alt="logo"
+        width="150px"
+        height="150px"
+      />
+
+      <div class="flex flex-row gap-4 mt-11">
+        <ul class="flex flex-row gap-8">
+          <li class="hover:text-[#f34f3f]"><a href="/index.html">HOME</a></li>
+          <li class="hover:text-[#f34f3f]"><a href="/shop.html">SHOP</a></li>
+          <li class="hover:text-[#f34f3f]"><a href="/blog.html">BLOG</a></li>
+          <li class="hover:text-[#f34f3f]"><a href="/about.html">ABOUT</a></li>
+          <li class="hover:text-[#f34f3f]">
+            <a href="/contact.html">CONTACT</a>
+          </li>
+        </ul>
+      </div>
+
+      <div class="flex flex-row gap-8 mt-10">
+        <ul>
+          <input type="text" placeholder="Search our store" />
+          <i
+            class="mr-8 text-xl text-gray-700 cursor-pointer fas fa-search hover:text-[#f34f3f]"
+          ></i>
+
+          <i
+            class="text-xl text-gray-700 cursor-pointer fas fa-user-circle hover:text-[#f34f3f]"
+          ></i>
+          <i
+            class="text-xl text-gray-700 cursor-pointer fas fa-shopping-cart hover:text-[#f34f3f]"
+          ></i>
+        </ul>
+      </div>
+    </nav>
+    <section class="mt-10">
+      <div class="relative w-full h-[400px]">
+        <img
+          src="https://eme-4.myshopify.com/cdn/shop/files/testmonal-bg_7d1bccdc-aeeb-4d9d-ae18-35fe0dc21a29.jpg?v=1663067078"
+          alt=""
+          class="object-cover w-full h-full"
+        />
+
+        <h1
+          class="absolute inset-0 z-10 flex items-center justify-center text-4xl font-semibold text-[#323232] name md:text-5xl"
+        >
+          About Us
+        </h1>
+      </div>
+    </section>
+  </body>
+</html>

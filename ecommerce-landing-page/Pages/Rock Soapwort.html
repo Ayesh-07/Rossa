@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Rossa - Rock Soapwort</title>
+  </head>
+  <body class="font-['Rubik'] text-[#323232] bg-white overflow-x-hidden">
+    <nav
+      class="sticky top-0 z-[100] bg-white border-b border-gray-100 shadow-sm"
+    >
+      <div
+        class="flex items-center justify-between px-6 py-4 mx-auto max-w-7xl"
+      >
+        <img src="/logo.png" alt="logo" class="w-[110px] md:w-[140px]" />
+
+        <ul class="items-center hidden gap-8 text-sm font-medium lg:flex">
+          <li>
+            <a href="/index.html" class="hover:text-[#f34f3f] transition-colors"
+              >HOME</a
+            >
+          </li>
+          <li>
+            <a href="/shop.html" class="hover:text-[#f34f3f] transition-colors"
+              >SHOP</a
+            >
+          </li>
+          <li>
+            <a href="/blog.html" class="hover:text-[#f34f3f] transition-colors"
+              >BLOG</a
+            >
+          </li>
+          <li>
+            <a href="/about.html" class="hover:text-[#f34f3f] transition-colors"
+              >ABOUT</a
+            >
+          </li>
+          <li>
+            <a
+              href="/contact.html"
+              class="hover:text-[#f34f3f] transition-colors"
+              >CONTACT</a
+            >
+          </li>
+        </ul>
+
+        <div class="flex items-center gap-5">
+          <div class="relative hidden md:block">
+            <input
+              type="text"
+              placeholder="Search..."
+              class="border-b border-gray-300 px-2 py-1 text-sm outline-none focus:border-[#f34f3f] w-32 focus:w-48 transition-all"
+            />
+            <i
+              class="absolute right-0 text-gray-400 -translate-y-1/2 top-1/2 fas fa-search"
+            ></i>
+          </div>
+          <i
+            class="text-xl cursor-pointer far fa-user hover:text-[#f34f3f] transition-colors"
+          ></i>
+          <div
+            class="relative cursor-pointer hover:text-[#f34f3f] transition-colors"
+          >
+            <i class="text-xl fas fa-shopping-basket"></i>
+            <span
+              class="absolute -top-2 -right-2 bg-[#f34f3f] text-white text-[10px] rounded-full h-4 w-4 flex items-center justify-center font-bold"
+              >0</span
+            >
+          </div>
+          <button id="menu-btn" class="text-2xl lg:hidden focus:outline-none">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+
+      <div
+        id="mobile-menu"
+        class="absolute left-0 flex-col hidden w-full gap-4 p-6 bg-white border-t shadow-xl top-full lg:hidden"
+      >
+        <a
+          href="/index.html"
+          class="pb-2 font-medium border-b hover:text-[#f34f3f]"
+          >HOME</a
+        >
+        <a
+          href="/shop.html"
+          class="pb-2 font-medium border-b hover:text-[#f34f3f]"
+          >SHOP</a
+        >
+        <a
+          href="/blog.html"
+          class="pb-2 font-medium border-b hover:text-[#f34f3f]"
+          >BLOG</a
+        >
+        <a
+          href="/about.html"
+          class="pb-2 font-medium border-b hover:text-[#f34f3f]"
+          >ABOUT</a
+        >
+        <a href="/contact.html" class="font-medium hover:text-[#f34f3f]"
+          >CONTACT</a
+        >
+      </div>
+    </nav>
+
+    <header class="relative w-full h-[220px] md:h-[350px]">
+      <img
+        src="https://eme-4.myshopify.com/cdn/shop/files/testmonal-bg_7d1bccdc-aeeb-4d9d-ae18-35fe0dc21a29.jpg?v=1663067078"
+        class="object-cover w-full h-full"
+        alt="background"
+      />
+      <div
+        class="absolute inset-0 flex flex-col items-center justify-center px-4 text-center bg-black/5"
+      >
+        <h1
+          class="text-3xl md:text-5xl font-bold uppercase text-[#323232] tracking-tight"
+        >
+          Rock Soapwort
+        </h1>
+        <p class="mt-2 text-sm font-medium text-gray-600 md:text-base">
+          Home / Product Details
+        </p>
+      </div>
+    </header>
+
+    <main class="px-6 py-12 mx-auto max-w-7xl lg:py-20">
+      <div class="grid items-start grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-20">
+        <div
+          class="overflow-hidden border border-gray-100 shadow-sm rounded-2xl group"
+        >
+          <img
+            src="https://eme-4.myshopify.com/cdn/shop/products/2_b2622957-a48b-4b13-bdda-4ed21618e67e_1024x1024_crop_center.jpg?v=1663130326"
+            class="w-full h-auto transition-transform duration-700 group-hover:scale-110"
+            alt="Rock Soapwort"
+          />
+        </div>
+
+        <div class="flex flex-col">
+          <div class="flex items-center gap-2 mb-2">
+            <span class="w-2 h-2 bg-green-500 rounded-full"></span>
+            <span
+              class="text-[#f34f3f] font-bold text-xs tracking-widest uppercase"
+              >In Stock</span
+            >
+          </div>
+          <h2 class="mb-4 text-4xl font-bold">Rock Soapwort</h2>
+
+          <div class="flex items-center gap-4 mb-6">
+            <span class="text-3xl font-bold text-[#f34f3f]">$70.00</span>
+            <span class="text-xl font-light text-gray-400 line-through"
+              >$95.00</span
+            >
+          </div>
+
+          <div
+            class="mb-8 space-y-1 text-sm font-medium tracking-wide text-gray-500 uppercase"
+          >
+            <p>SKU: <span class="text-[#323232]">1411</span></p>
+            <p>Category: <span class="text-[#323232]">Indoor Plants</span></p>
+          </div>
+
+          <p class="mb-8 text-lg leading-relaxed text-gray-600">
+            Experience the natural beauty of Rock Soapwort. Perfect for adding a
+            touch of elegance to your living space. Hand-picked and carefully
+            nurtured for lasting freshness.
+          </p>
+
+          <div class="flex flex-col gap-4 mb-8 sm:flex-row">
+            <div
+              class="flex items-center border border-gray-300 rounded h-[55px] w-full sm:w-32 justify-between px-2"
+            >
+              <button class="w-10 h-10 hover:text-[#f34f3f]">-</button>
+              <input
+                type="text"
+                value="1"
+                class="w-8 font-bold text-center bg-transparent outline-none"
+              />
+              <button class="w-10 h-10 hover:text-[#f34f3f]">+</button>
+            </div>
+            <button
+              class="flex-grow h-[55px] bg-[#f34f3f] text-white font-bold rounded hover:bg-gray-900 transition-all uppercase tracking-wider"
+            >
+              Add To Cart
+            </button>
+            <button
+              class="h-[55px] w-[55px] flex items-center justify-center border border-gray-300 rounded hover:text-[#f34f3f] hover:border-[#f34f3f] transition-all group"
+            >
+              <i class="text-xl far fa-heart group-hover:scale-110"></i>
+            </button>
+          </div>
+
+          <div
+            class="p-6 border-2 border-gray-200 border-dashed rounded-xl bg-gray-50/50"
+          >
+            <div class="flex items-start gap-3 mb-6">
+              <input
+                type="checkbox"
+                id="term"
+                class="accent-[#f34f3f] w-5 h-5 mt-0.5 cursor-pointer"
+              />
+              <label for="term" class="text-sm text-gray-600 cursor-pointer"
+                >I agree with the terms and conditions and understand the
+                delivery process.</label
+              >
+            </div>
+
+            <button
+              class="w-full py-4 bg-gray-900 text-white font-bold rounded hover:bg-[#f34f3f] transition-all uppercase mb-8"
+            >
+              BUY IT NOW
+            </button>
+
+            <div class="text-center">
+              <p
+                class="text-[10px] font-bold tracking-[0.2em] text-gray-400 uppercase mb-4"
+              >
+                Guaranteed safe checkout
+              </p>
+              <div class="flex flex-wrap justify-center gap-4 transition-all">
+                <img
+                  src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/paypal-a7c68b85.svg"
+                  class="h-7"
+                  alt="paypal"
+                />
+                <img
+                  src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/visa-65d650f7.svg"
+                  class="h-7"
+                  alt="visa"
+                />
+                <img
+                  src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/master-54b5a7ce.svg"
+                  class="h-7"
+                  alt="master"
+                />
+                <img
+                  src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/apple_pay-1721ebad.svg"
+                  class="h-7"
+                  alt="apple pay"
+                />
+                <img
+                  src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/google_pay-34c30515.svg"
+                  class="h-7"
+                  alt="google pay"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script>
+      const btn = document.getElementById("menu-btn");
+      const menu = document.getElementById("mobile-menu");
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+        menu.classList.toggle("flex");
+      });
+
+      window.addEventListener("click", (e) => {
+        if (!btn.contains(e.target) && !menu.contains(e.target)) {
+          menu.classList.add("hidden");
+        }
+      });
+    </script>
+  </body>
+</html>

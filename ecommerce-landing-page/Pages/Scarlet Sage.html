@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Rossa - Scarlet Sage</title>
+  </head>
+  <body class="font-['Rubik'] overflow-x-hidden text-[#323232]">
+    <nav class="sticky top-0 z-50 bg-white border-b shadow-sm">
+      <div
+        class="flex items-center justify-between px-6 py-4 mx-auto max-w-7xl"
+      >
+        <img src="/logo.png" alt="logo" class="w-[120px] md:w-[150px]" />
+
+        <ul class="items-center hidden gap-8 text-sm font-medium lg:flex">
+          <li class="hover:text-[#f34f3f] transition-colors">
+            <a href="/index.html">HOME</a>
+          </li>
+          <li class="hover:text-[#f34f3f] transition-colors">
+            <a href="/shop.html">SHOP</a>
+          </li>
+          <li class="hover:text-[#f34f3f] transition-colors">
+            <a href="/blog.html">BLOG</a>
+          </li>
+          <li class="hover:text-[#f34f3f] transition-colors">
+            <a href="/about.html">ABOUT</a>
+          </li>
+          <li class="hover:text-[#f34f3f] transition-colors">
+            <a href="/contact.html">CONTACT</a>
+          </li>
+        </ul>
+
+        <div class="flex items-center gap-6">
+          <div class="relative hidden md:block">
+            <input
+              type="text"
+              placeholder="Search..."
+              class="border-b px-2 py-1 text-sm outline-none focus:border-[#f34f3f] w-32 focus:w-48 transition-all"
+            />
+            <i
+              class="absolute right-0 text-gray-500 -translate-y-1/2 fas fa-search top-1/2"
+            ></i>
+          </div>
+          <div class="flex items-center gap-4 text-xl text-gray-700">
+            <i
+              class="hidden cursor-pointer fas fa-user-circle hover:text-[#f34f3f] md:block"
+            ></i>
+            <i
+              class="relative cursor-pointer fas fa-shopping-cart hover:text-[#f34f3f]"
+            >
+              <span
+                class="absolute -top-2 -right-2 bg-[#f34f3f] text-white text-[10px] rounded-full h-4 w-4 flex items-center justify-center"
+                >0</span
+              >
+            </i>
+            <button id="menu-btn" class="lg:hidden focus:outline-none">
+              <i class="fas fa-bars"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        id="mobile-menu"
+        class="absolute left-0 flex-col hidden w-full gap-4 p-6 bg-white border-t shadow-lg top-full lg:hidden"
+      >
+        <a href="/index.html" class="font-medium hover:text-[#f34f3f]">HOME</a>
+        <a href="/shop.html" class="font-medium hover:text-[#f34f3f]">SHOP</a>
+        <a href="/blog.html" class="font-medium hover:text-[#f34f3f]">BLOG</a>
+        <a href="/about.html" class="font-medium hover:text-[#f34f3f]">ABOUT</a>
+        <a href="/contact.html" class="font-medium hover:text-[#f34f3f]"
+          >CONTACT</a
+        >
+      </div>
+    </nav>
+
+    <section>
+      <div class="relative w-full h-[250px] md:h-[400px]">
+        <img
+          src="https://eme-4.myshopify.com/cdn/shop/files/testmonal-bg_7d1bccdc-aeeb-4d9d-ae18-35fe0dc21a29.jpg?v=1663067078"
+          class="object-cover w-full h-full"
+        />
+        <div class="absolute flex items-center justify-center">
+          <h1
+            class="text-4xl md:text-6xl font-bold text-[#323232] tracking-tight"
+          >
+            Scarlet Sage
+          </h1>
+        </div>
+      </div>
+    </section>
+
+    <main class="px-6 py-12 mx-auto max-w-7xl lg:py-24">
+      <div class="grid items-start grid-cols-1 gap-16 lg:grid-cols-2">
+        <div class="w-full">
+          <img
+            src="//eme-4.myshopify.com/cdn/shop/products/3_f3351c4f-22a2-45b5-aa4a-c37c1200efc9_1024x1024_crop_center.jpg?v=1663130331"
+            alt="Scarlet Sage"
+            class="w-full h-auto rounded-lg shadow-sm"
+          />
+        </div>
+
+        <div class="flex flex-col">
+          <h2 class="mb-2 text-4xl font-semibold">Scarlet Sage</h2>
+          <p class="mb-4 font-medium text-gray-500">SKU: 1411</p>
+          <p class="text-3xl font-bold text-[#f34f3f] mb-6">$20.00</p>
+
+          <p class="pb-8 mb-8 text-lg leading-relaxed text-gray-600 border-b">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsa, sint
+            ipsum? Facilis unde enim rerum id, nisi dolorum nam aliquid eveniet
+            labore maiores? Dolorum, rem repudiandae. Voluptatibus nostrum
+            corrupti dignissimos.
+          </p>
+
+          <div class="space-y-6">
+            <div class="flex items-center gap-4">
+              <button
+                class="flex-grow md:flex-none md:w-[250px] bg-[#f34f3f] text-white py-4 px-8 rounded font-bold hover:bg-gray-900 transition-colors"
+              >
+                ADD TO CART
+              </button>
+              <i
+                class="text-4xl fa-solid fa-heart text-[#f34f3f] hover:text-gray-900 cursor-pointer transition-colors"
+              ></i>
+            </div>
+
+            <div class="flex items-center gap-3">
+              <input
+                type="checkbox"
+                id="term"
+                class="w-5 h-5 accent-[#f34f3f] cursor-pointer"
+              />
+              <label for="term" class="text-sm text-gray-600 cursor-pointer"
+                >I agree with the terms and conditions</label
+              >
+            </div>
+
+            <button
+              class="w-full lg:max-w-[500px] bg-[#f34f3f] text-white py-4 px-8 rounded font-bold hover:bg-gray-900 transition-colors"
+            >
+              BUY IT NOW
+            </button>
+          </div>
+
+          <div class="pt-8 mt-12 border-t">
+            <p
+              class="mb-6 text-xs font-bold tracking-widest text-center text-gray-400 uppercase lg:text-left"
+            >
+              Guaranteed safe checkout
+            </p>
+            <div
+              class="flex flex-wrap justify-center gap-4 transition-all lg:justify-start grayscale hover:grayscale-0"
+            >
+              <img
+                src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/paypal-a7c68b85.svg"
+                class="h-8"
+                alt="paypal"
+              />
+              <img
+                src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/visa-65d650f7.svg"
+                class="h-8"
+                alt="visa"
+              />
+              <img
+                src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/master-54b5a7ce.svg"
+                class="h-8"
+                alt="master"
+              />
+              <img
+                src="//eme-4.myshopify.com/cdn/shopifycloud/storefront/assets/payment_icons/apple_pay-1721ebad.svg"
+                class="h-8"
+                alt="apple pay"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script>
+      const btn = document.getElementById("menu-btn");
+      const menu = document.getElementById("mobile-menu");
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+        menu.classList.toggle("flex");
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="index.css" />
+    <title>Rossa</title>
+  </head>
+  <body>
+    <nav class="sticky top-0 z-50 bg-white border-b shadow-sm">
+      <div
+        class="flex items-center justify-between px-6 py-4 mx-auto max-w-7xl"
+      >
+        <img src="/logo.png" alt="logo" class="w-[120px] md:w-[150px]" />
+
+        <ul class="items-center hidden gap-8 text-sm font-medium lg:flex">
+          <li class="hover:text-[#f34f3f] transition-colors">
+            <a href="/index.html">HOME</a>
+          </li>
+          <li class="hover:text-[#f34f3f] transition-colors">
+            <a href="/shop.html">SHOP</a>
+          </li>
+          <li class="hover:text-[#f34f3f] transition-colors">
+            <a href="/blog.html">BLOG</a>
+          </li>
+          <li class="hover:text-[#f34f3f] transition-colors">
+            <a href="/about.html">ABOUT</a>
+          </li>
+          <li class="hover:text-[#f34f3f] transition-colors">
+            <a href="/contact.html">CONTACT</a>
+          </li>
+        </ul>
+
+        <div class="flex items-center gap-6">
+          <div class="relative hidden md:block">
+            <input
+              type="text"
+              placeholder="Search..."
+              class="border-b px-2 py-1 text-sm outline-none focus:border-[#f34f3f] w-32 focus:w-48 transition-all"
+            />
+            <i
+              class="absolute right-0 text-gray-500 -translate-y-1/2 fas fa-search top-1/2"
+            ></i>
+          </div>
+          <div class="flex items-center gap-4 text-xl text-gray-700">
+            <i
+              class="hidden cursor-pointer fas fa-user-circle hover:text-[#f34f3f] md:block"
+            ></i>
+            <i
+              class="relative cursor-pointer fas fa-shopping-cart hover:text-[#f34f3f]"
+            >
+              <span
+                class="absolute -top-2 -right-2 bg-[#f34f3f] text-white text-[10px] rounded-full h-4 w-4 flex items-center justify-center"
+                >0</span
+              >
+            </i>
+            <button id="menu-btn" class="lg:hidden focus:outline-none">
+              <i class="fas fa-bars"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        id="mobile-menu"
+        class="absolute left-0 flex-col hidden w-full gap-4 p-6 bg-white border-t shadow-lg top-full lg:hidden"
+      >
+        <a href="/index.html" class="font-medium hover:text-[#f34f3f]">HOME</a>
+        <a href="/shop.html" class="font-medium hover:text-[#f34f3f]">SHOP</a>
+        <a href="/blog.html" class="font-medium hover:text-[#f34f3f]">BLOG</a>
+        <a href="/about.html" class="font-medium hover:text-[#f34f3f]">ABOUT</a>
+        <a href="/contact.html" class="font-medium hover:text-[#f34f3f]"
+          >CONTACT</a
+        >
+      </div>
+    </nav>
+
+    <section>
+      <div class="relative">
+        <img
+          src="https://eme-4.myshopify.com/cdn/shop/files/slidear-2.jpg?v=1663067072"
+          alt=""
+          class="w-full h-[70vh] md:h-[90vh] object-cover"
+        />
+
+        <div
+          class="absolute inset-0 flex flex-col justify-center px-6 text-gray-900 md:px-20"
+        >
+          <p class="mb-3 text-sm font-medium md:text-base">
+            | 50% Off For New Members
+          </p>
+
+          <h1 class="mb-4 text-3xl font-semibold md:text-5xl rossa">
+            Rossa Blooms Happiness!
+          </h1>
+
+          <p class="max-w-md mb-6 text-base font-light md:text-xl">
+            Flowers that speak the language of love.
+          </p>
+
+          <button
+            class="w-fit rounded-lg bg-[#f34f3f] px-5 py-2 text-white text-sm hover:opacity-90"
+          >
+            START SHOPPING
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <p class="mt-40 text-5xl text-center text-gray-900 products">
+        Our Products
+      </p>
+      <p class="mt-5 font-light text-center text-l">
+        A perfect blend of creativity, energy, communication, happiness and
+        <br />
+        love. Let us arrange a smile for you.
+      </p>
+
+      <div class="grid gap-8 px-6 mt-10 lg:grid-cols-4 sm:grid-cols-2">
+        <div>
+          <a href="Pages/MajestyPalm.html">
+            <img
+              src="https://eme-4.myshopify.com/cdn/shop/products/p1_large.jpg?v=1663130340"
+              alt=""
+          /></a>
+          <div class="gap-2 mt-5 text-center">
+            <a class="text-[#323232]" href="#">Majesty Palm</a><br />
+            <span class="text-[#f34f3f]">$10.00</span>
+            <span class="text-sm text-[#666666] line-through">$20.00</span>
+          </div>
+        </div>
+        <div>
+          <a href="Pages/Foxglove Flower.html"
+            ><img
+              src="https://eme-4.myshopify.com/cdn/shop/products/4_490fb9a4-3495-4162-bb85-a1df3228ed9e_large.jpg?v=1663130336"
+              alt=""
+          /></a>
+          <div class="gap-2 mt-5 text-center">
+            <a class="text-[#323232]" href="#">Foxglove Flower</a><br />
+            <span class="text-[#f34f3f]">$25.00</span>
+            <span class="text-sm text-[#666666] line-through">$30.00</span>
+          </div>
+        </div>
+        <div>
+          <a href="Pages/Rock Soapwort.html"
+            ><img
+              src="//eme-4.myshopify.com/cdn/shop/products/2_b2622957-a48b-4b13-bdda-4ed21618e67e_1024x1024_crop_center.jpg?v=1663130326"
+              alt=""
+          /></a>
+          <div class="gap-2 mt-5 text-center">
+            <a class="text-[#323232]" href="#">Rock Soapwort</a><br />
+            <span class="text-[#f34f3f]">$50.00</span>
+            <span class="text-sm text-[#666666] line-through">$70.00</span>
+          </div>
+        </div>
+        <div>
+          <a href="Pages/Summer Savory.html"
+            ><img
+              src="//eme-4.myshopify.com/cdn/shop/products/8_46476e7d-fd9d-45aa-a2ae-14a0dd33555a_1024x1024_crop_center.jpg?v=1663130305"
+              alt=""
+          /></a>
+          <div class="gap-2 mt-5 text-center">
+            <a class="text-[#323232]" href="#">Summer Savory</a><br />
+            <span class="text-[#f34f3f]">$80.00</span>
+            <span class="text-sm text-[#666666] line-through">$90.00</span>
+          </div>
+        </div>
+        <div>
+          <a href="Pages/Sweet Alyssum.html"
+            ><img
+              src="//eme-4.myshopify.com/cdn/shop/products/13_1024x1024_crop_center.jpg?v=1663130295"
+              alt=""
+          /></a>
+          <div class="gap-2 mt-5 text-center">
+            <a class="text-[#323232]" href="#">Sweet Alyssum</a><br />
+            <span class="text-[#f34f3f]">$30.00</span>
+            <span class="text-sm text-[#666666] line-through">$20.00</span>
+          </div>
+        </div>
+
+        <div>
+          <a href="Pages/Wild Roses.html"
+            ><img
+              src="//eme-4.myshopify.com/cdn/shop/products/10_1024x1024_crop_center.jpg?v=1663130300"
+              alt=""
+          /></a>
+          <div class="gap-2 mt-5 text-center">
+            <a class="text-[#323232]" href="#">Wild Roses</a><br />
+            <span class="text-[#f34f3f]">$20.00</span>
+            <span class="text-sm text-[#666666] line-through">$10.00</span>
+          </div>
+        </div>
+        <div>
+          <a href="Pages/Scarlet Sage.html">
+            <img
+              src="//eme-4.myshopify.com/cdn/shop/products/3_f3351c4f-22a2-45b5-aa4a-c37c1200efc9_1024x1024_crop_center.jpg?v=1663130331"
+              alt=""
+          /></a>
+          <div class="gap-2 mt-5 text-center">
+            <a class="text-[#323232]" href="#">Scarlet Sage</a><br />
+            <span class="text-[#f34f3f]">$10.00</span>
+            <span class="text-sm text-[#666666] line-through">$20.00</span>
+          </div>
+        </div>
+        <div>
+          <a href="Pages/Lity Majesty Palm.html">
+            <img
+              src="//eme-4.myshopify.com/cdn/shop/products/15_743b9a5c-c316-4b20-8f16-ed8967a53d0d_1024x1024_crop_center.jpg?v=1663130290"
+              alt=""
+          /></a>
+          <div class="gap-2 mt-5 text-center">
+            <a class="text-[#323232]" href="#">Lity Majesty Palm</a><br />
+            <span class="text-[#f34f3f]">$80.00</span>
+            <span class="text-sm text-[#666666] line-through">$90.00</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div
+        class="grid grid-cols-1 gap-10 p-5 m-5 mt-40 lg:grid-cols-2 md:grid-cols-2"
+      >
+        <div>
+          <img
+            src="//eme-4.myshopify.com/cdn/shop/files/about-us_0ff9b3ff-4cf5-4ddb-a83e-69e64a355f88_1170x500_crop_center.jpg?v=1663067070"
+            alt=""
+          />
+        </div>
+        <div class="text-[#323232]">
+          <h2 class="mb-5 text-4xl">
+            Surprise Your Valentine with Something Truly Special!
+          </h2>
+          <p class="text-sm">
+            We believe flowers have the power to speak when words fall short.
+            That’s why every arrangement we create is inspired by love, beauty,
+            and unforgettable moments.From fresh, hand-picked blooms to elegant
+            designs, we focus on creating memories that last forever.
+          </p>
+          <ul class="mt-4 text-sm list-disc">
+            <li>Hand-Picked Flowers</li>
+            <li>Inspired by Love & Nature</li>
+            <li>Perfect for Every Occasion</li>
+            <li>Memories That Last Forever</li>
+          </ul>
+          <button class="rounded text-medium bg-[#f34f3f] p-3 text-white mt-5">
+            READ MORE
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <p class="mt-40 text-5xl text-center text-gray-900 products">
+        Featured Items
+      </p>
+      <p class="mt-5 font-light text-center text-l">
+        A perfect blend of creativity, energy, communication, happiness and
+        <br />
+        love. Let us arrange a smile for you.
+      </p>
+
+      <div
+        class="grid grid-cols-1 gap-6 m-10 lg:grid-cols-4 place-items-center"
+      >
+        <div>
+          <a href="Pages/Foxglove Flower.html">
+            <img
+              src="https://eme-4.myshopify.com/cdn/shop/products/4_490fb9a4-3495-4162-bb85-a1df3228ed9e_large.jpg?v=1663130336"
+              alt=""
+          /></a>
+          <div class="gap-2 mt-5 text-center">
+            <a class="text-[#323232]" href="#">Foxglove Flower</a><br />
+            <span class="text-[#f34f3f]">$25.00</span>
+            <span class="text-sm text-[#666666] line-through">$30.00</span>
+          </div>
+        </div>
+        <div>
+          <a href="Pages/Rock Soapwort.html">
+            <img
+              src="//eme-4.myshopify.com/cdn/shop/products/2_b2622957-a48b-4b13-bdda-4ed21618e67e_1024x1024_crop_center.jpg?v=1663130326"
+              alt=""
+          /></a>
+          <div class="gap-2 mt-5 text-center">
+            <a class="text-[#323232]" href="#">Rock Soapwort</a><br />
+            <span class="text-[#f34f3f]">$50.00</span>
+            <span class="text-sm text-[#666666] line-through">$70.00</span>
+          </div>
+        </div>
+
+        <div>
+          <a href="Pages/Sweet Alyssum.html">
+            <img
+              src="//eme-4.myshopify.com/cdn/shop/products/13_1024x1024_crop_center.jpg?v=1663130295"
+              alt=""
+          /></a>
+          <div class="gap-2 mt-5 text-center">
+            <a class="text-[#323232]" href="#">Sweet Alyssum</a><br />
+            <span class="text-[#f34f3f]">$30.00</span>
+            <span class="text-sm text-[#666666] line-through">$20.00</span>
+          </div>
+        </div>
+
+        <div>
+          <a href="Pages/Scarlet Sage.html">
+            <img
+              src="//eme-4.myshopify.com/cdn/shop/products/3_f3351c4f-22a2-45b5-aa4a-c37c1200efc9_1024x1024_crop_center.jpg?v=1663130331"
+              alt=""
+          /></a>
+          <div class="gap-2 mt-5 text-center">
+            <a class="text-[#323232]" href="#">Scarlet Sage</a><br />
+            <span class="text-[#f34f3f]">$10.00</span>
+            <span class="text-sm text-[#666666] line-through">$20.00</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mt-32">
+      <p class="mb-8 text-2xl text-center text-gray-900 md:text-4xl products">
+        Subscribe The Rossa Valley!
+      </p>
+
+      <div
+        class="flex flex-col items-center justify-center gap-4 px-6 md:flex-row md:gap-10"
+      >
+        <i class="text-lg fa-solid fa-envelope hover:text-[#f34f3f]"></i>
+
+        <input
+          class="w-full md:w-[500px] text-[#323232] font-light outline-0 border-b border-gray-400 py-2"
+          type="email"
+          name="email"
+          id="mail"
+          placeholder="Enter Your Email"
+        />
+
+        <a href="index.html">
+          <span
+            class="uppercase text-sm md:text-base text-[#323232] hover:text-[#f34f3f]"
+          >
+            Subscribe
+          </span>
+        </a>
+      </div>
+
+      <hr class="w-[70%] md:w-[60%] mx-auto border-gray-400 mt-6" />
+    </section>
+
+    <br /><br /><br />
+
+    <section>
+      <footer
+        class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 bg-[#222222] text-white p-10"
+      >
+        <div class="text-center lg:text-left">
+          <p class="text-sm leading-6">
+            A perfect blend of creativity, energy, communication, happiness and
+            love. Let us arrange a smile for you.
+          </p>
+
+          <div class="flex justify-center gap-8 mt-6 text-lg lg:justify-start">
+            <i
+              class="fa-brands fa-facebook-f cursor-pointer hover:text-[#f34f3f]"
+            ></i>
+            <i
+              class="fa-brands fa-google cursor-pointer hover:text-[#f34f3f]"
+            ></i>
+            <i
+              class="fa-brands fa-twitter cursor-pointer hover:text-[#f34f3f]"
+            ></i>
+            <i
+              class="fa-brands fa-youtube cursor-pointer hover:text-[#f34f3f]"
+            ></i>
+          </div>
+        </div>
+
+        <div class="text-center lg:text-left">
+          <p class="mb-4 font-semibold uppercase">Information</p>
+          <div class="flex flex-col gap-3 text-sm abc">
+            <span class="hover:text-[#f34f3f] cursor-pointer">Contact us</span>
+            <span class="hover:text-[#f34f3f] cursor-pointer"
+              >Delivery Information</span
+            >
+            <span class="hover:text-[#f34f3f] cursor-pointer"
+              >Privacy & Policy</span
+            >
+            <span class="hover:text-[#f34f3f] cursor-pointer"
+              >Terms & Condition</span
+            >
+            <span class="hover:text-[#f34f3f] cursor-pointer"
+              >Manufactures</span
+            >
+          </div>
+        </div>
+
+        <div class="text-center lg:text-left">
+          <p class="mb-4 font-semibold uppercase">My Account</p>
+          <div class="flex flex-col gap-3 text-sm abc">
+            <span class="hover:text-[#f34f3f] cursor-pointer">My Account</span>
+            <span class="hover:text-[#f34f3f] cursor-pointer">My Cart</span>
+            <span class="hover:text-[#f34f3f] cursor-pointer">Login</span>
+            <span class="hover:text-[#f34f3f] cursor-pointer">Wishlist</span>
+            <span class="hover:text-[#f34f3f] cursor-pointer">Checkout</span>
+          </div>
+        </div>
+
+        <div class="text-center lg:text-left">
+          <p class="mb-4 font-semibold uppercase">Customer Service</p>
+          <div class="flex flex-col gap-3 text-sm abc">
+            <span class="hover:text-[#f34f3f] cursor-pointer">Contact us</span>
+            <span class="hover:text-[#f34f3f] cursor-pointer"
+              >Delivery Information</span
+            >
+            <span class="hover:text-[#f34f3f] cursor-pointer"
+              >Privacy & Policy</span
+            >
+            <span class="hover:text-[#f34f3f] cursor-pointer"
+              >Terms & Condition</span
+            >
+            <span class="hover:text-[#f34f3f] cursor-pointer"
+              >Manufactures</span
+            >
+          </div>
+        </div>
+      </footer>
+    </section>
+
+    <script>
+      const btn = document.getElementById("menu-btn");
+      const menu = document.getElementById("mobile-menu");
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+      });
+      window.addEventListener("click", (e) => {
+        if (!btn.contains(e.target) && !menu.contains(e.target)) {
+          menu.classList.add("hidden");
+        }
+      });
+    </script>
+  </body>
+</html>
